@@ -10,7 +10,7 @@ The project uses the famous MNIST dataset, which consists of 60,000 labeled imag
 * Two fully connected layers (Dense) are added on top of the flattened output. The first dense layer has 128 units with a ReLU activation function, while the second dense layer has 10 units with a softmax activation function, which gives the probability of each class (0 to 9) being the correct digit.
 
 ## Model Evaluation
-![1](https://user-images.githubusercontent.com/97530517/232014919-390ab15f-67e6-4a63-bef3-9005d795135f.PNG)
+![1]
 
 ## Model Deployment
 ### Streamlit Front-end
@@ -18,7 +18,7 @@ The Streamlit front-end provides a simple and interactive web-based user interfa
 
 1. Draw a digit on a canvas: Users can use the mouse or touchpad to draw a digit on a canvas provided by the Streamlit app. The drawn image is then passed to the trained CNN model for prediction.
 2. Display prediction results: The Streamlit app displays the predicted digit.
-3. [Link to Streamlit Application](https://vinay2022-hand-written-digit-recognition.streamlit.app/)
+3. [Link to Streamlit Application]
 ## Sample Output
-![full](https://user-images.githubusercontent.com/97530517/232018256-94749378-9d7b-4b33-a0a9-376bd2862392.PNG)
-![image (1)](https://user-images.githubusercontent.com/97530517/232014753-7cd8a16c-1b42-4a5c-b67b-27998331ef8e.png)
+![full]
+![image (1)]
